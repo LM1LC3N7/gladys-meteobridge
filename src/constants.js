@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 // -----------------------------------------------------------------------------
 // Limits, pacing and the keys users store (manifest keys, device type): the
 // keys are forever, never rename them.
@@ -10,8 +12,12 @@ export const HOUR = 60 * MINUTE;
 /** The documented template page of the Meteobridge web server (wiki, "Add-On Services"). */
 export const TEMPLATE_PATH = '/cgi-bin/template.cgi';
 
-export const USER_AGENT =
-  'gladys-meteobridge/0.1.0 (+https://github.com/LM1LC3N7/gladys-meteobridge)';
+/** The version of the package (the release bumps it): the User-Agent follows. */
+export const VERSION = JSON.parse(
+  readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+).version;
+
+export const USER_AGENT = `gladys-meteobridge/${VERSION} (+https://github.com/LM1LC3N7/gladys-meteobridge)`;
 
 /** One HTTP request to the gateway (the body read included). */
 export const HTTP_TIMEOUT = 10 * SECOND;

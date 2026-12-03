@@ -98,6 +98,8 @@ const stateFile = (dir) => JSON.parse(readFileSync(join(dir, 'state.json'), 'utf
 
 // --- First read ---------------------------------------------------------------------
 
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
 test('the first read: one device per gateway, the fields it gave, values in core units', async (t) => {
   gw = installFetch();
   const { gladys } = await setup(t);
@@ -142,9 +144,9 @@ test('the request: the template page, Basic authentication, the password never i
     call.init.headers.Authorization,
     `Basic ${Buffer.from(`${USER}:${PASSWORD}`).toString('base64')}`,
   );
-  assert.match(
+  assert.equal(
     call.init.headers['User-Agent'],
-    /^gladys-meteobridge\/0\.1\.0 \(\+https:\/\/github\.com\/LM1LC3N7\/gladys-meteobridge\)$/,
+    `gladys-meteobridge/${pkg.version} (+https://github.com/LM1LC3N7/gladys-meteobridge)`,
   );
   assert.equal(call.init.redirect, 'manual');
   assert.equal(call.init.method, undefined, 'GET only');
