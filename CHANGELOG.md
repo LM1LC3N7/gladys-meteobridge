@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Meteobridge (with its trademark notice)
@@ -37,6 +39,7 @@ the notes of the version's GitHub Release.
   again by themselves; a busy gateway gets a pause. Never tested with a real
   Meteobridge yet.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-meteobridge/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-meteobridge/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-meteobridge/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-meteobridge/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-meteobridge/releases/tag/v0.1.1
