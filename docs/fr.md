@@ -100,3 +100,5 @@ la seule méthode GET.
 La syntaxe des gabarits, les noms des capteurs et les unités sont ceux du wiki
 officiel de Meteobridge : https://www.meteobridge.com/wiki/index.php/Templates et
 https://www.meteobridge.com/wiki/index.php/Add-On_Services. Aucun code n'a été copié.
+
+Meteobridge et son logo sont des marques de smartbedded GmbH.

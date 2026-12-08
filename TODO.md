@@ -87,3 +87,4 @@
   category `environment`.
 - No `poll_frequency`: the module reads at its own pace (`should_poll: false`).
 - [ ] r2 mineurs : tests pour shutdown() sans endEpoch() et endEpoch() sans clearTimeout.
+- 2026-12-08 — Logo: permitted; wiki logo of https://www.meteobridge.com/wiki/ (/wiki/resources/assets/mb-title-small.png, 160x60, saved as is, low resolution); no logo rule on the wiki (License Terms page is about software licences); the company is named smartbedded GmbH in the Disclaimers section of the wiki main page, trademark ownership not stated there: TO REVIEW.

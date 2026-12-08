@@ -18,3 +18,5 @@ the official Meteobridge wiki by smartbedded:
 (read on 2026-11-15). No text or code of the wiki is reproduced beyond the tag
 names the gateway understands. Meteobridge is a product of smartbedded; this
 integration is not affiliated with it.
+
+Meteobridge and its logo are trademarks of smartbedded GmbH.

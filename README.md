@@ -32,3 +32,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Meteobridge and its logo are trademarks of smartbedded GmbH.

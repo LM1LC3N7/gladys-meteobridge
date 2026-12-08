@@ -97,3 +97,5 @@ the GET method only.
 The template syntax, the sensor names and the units are those of the official
 Meteobridge wiki: https://www.meteobridge.com/wiki/index.php/Templates and
 https://www.meteobridge.com/wiki/index.php/Add-On_Services. No code was copied.
+
+Meteobridge and its logo are trademarks of smartbedded GmbH.
